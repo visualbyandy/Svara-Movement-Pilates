@@ -1,0 +1,8 @@
+{
+  "name": "Svara Movement - Holistic Wellness Studio",
+  "description": "A premium health and wellness studio website offering Pilates, Yoga, Strength Training, and Mindfulness in a serene, modern environment.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
